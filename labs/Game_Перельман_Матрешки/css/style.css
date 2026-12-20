@@ -235,6 +235,7 @@ h1 {
     height: 35%;
     border-radius: 50%;
     background: white;
+    box-shadow: calc(var(--w)*.23) 0 white;
 }
 .cheeks {
     position: absolute;
